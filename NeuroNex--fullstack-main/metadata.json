@@ -1,0 +1,7 @@
+{
+  "name": "PraniSeva Odisha — Civic Animal Welfare & Vaccination Dispatch",
+  "description": "Municipal stray animal reporting, spatial vaccination tracking, and volunteer dispatch platform for Bhubaneswar and Cuttack.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
