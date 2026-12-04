@@ -1,0 +1,148 @@
+.dispatch-panel {
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 3px 12px rgba(20, 35, 55, 0.04);
+  width: 100%;
+}
+
+.dispatch-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.dispatch-eyebrow {
+  margin: 0 0 7px;
+  color: #2563eb;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.dispatch-heading h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 19px;
+}
+
+.dispatch-count {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.dispatch-description {
+  margin: 10px 0 20px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.dispatch-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.dispatch-card {
+  padding: 16px;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.dispatch-card:hover {
+  border-color: #bfdbfe;
+  transform: translateY(-2px);
+}
+
+.dispatch-card-top,
+.dispatch-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.dispatch-card-top h3 {
+  margin: 0 0 6px;
+  color: #172033;
+  font-size: 14px;
+}
+
+.dispatch-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.priority-badge {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.priority-badge.high {
+  color: #dc2626;
+  background: #fef2f2;
+}
+
+.priority-badge.medium {
+  color: #c2410c;
+  background: #fff7ed;
+}
+
+.priority-badge.low {
+  color: #059669;
+  background: #ecfdf5;
+}
+
+.dispatch-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 15px 0;
+}
+
+.dispatch-details span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.dispatch-card-bottom {
+  padding-top: 11px;
+  border-top: 1px solid #f1f5f9;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.dispatch-note {
+  margin: 17px 0 0;
+  color: #94a3b8;
+  font-size: 10px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .dispatch-panel {
+    padding: 17px;
+  }
+
+  .dispatch-details {
+    gap: 9px;
+  }
+}

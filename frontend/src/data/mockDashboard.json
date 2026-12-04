@@ -1,0 +1,42 @@
+{
+  "kpis": {
+    "totalEstimatedDogs": 47126,
+    "totalVaccinated": 7403,
+    "overallCoveragePct": 15.7,
+    "dosesDeficit": 25586,
+    "activeHotspots": 2,
+    "abcViolations": 2
+  },
+  "wards": [
+    { "id": "ward-23", "name": "Ward 23 (BMC #1)", "ulb": "BMC", "center": [20.2961, 85.8245], "M": 267, "C": 158, "R": 24, "N": 1703, "coveragePct": 15.7, "tier": "RED", "riskScore": 91, "dosesNeeded": 926, "recentBites14d": 14, "cattleHazards": 3, "daysSinceLastDrive": 28 },
+    { "id": "jagamara", "name": "Jagamara (ITER Belt)", "ulb": "BMC", "center": [20.2569, 85.7985], "M": 190, "C": 110, "R": 22, "N": 920, "coveragePct": 20.7, "tier": "RED", "riskScore": 84, "dosesNeeded": 454, "recentBites14d": 11, "cattleHazards": 2, "daysSinceLastDrive": 22 },
+    { "id": "khandagiri", "name": "Khandagiri (NH-16)", "ulb": "BMC", "center": [20.2587, 85.7792], "M": 210, "C": 95, "R": 26, "N": 749, "coveragePct": 28.0, "tier": "RED", "riskScore": 79, "dosesNeeded": 315, "recentBites14d": 8, "cattleHazards": 6, "daysSinceLastDrive": 19 },
+    { "id": "patia", "name": "Patia", "ulb": "BMC", "center": [20.3533, 85.8266], "M": 420, "C": 120, "R": 65, "N": 770, "coveragePct": 54.5, "tier": "AMBER", "riskScore": 52, "dosesNeeded": 119, "recentBites14d": 4, "cattleHazards": 1, "daysSinceLastDrive": 10 },
+    { "id": "saheed-nagar", "name": "Saheed Nagar", "ulb": "BMC", "center": [20.2917, 85.8453], "M": 510, "C": 98, "R": 74, "N": 672, "coveragePct": 75.9, "tier": "GREEN", "riskScore": 24, "dosesNeeded": 0, "recentBites14d": 1, "cattleHazards": 0, "daysSinceLastDrive": 5 },
+    { "id": "old-town", "name": "Old Town", "ulb": "BMC", "center": [20.2382, 85.8337], "M": 310, "C": 130, "R": 48, "N": 830, "coveragePct": 37.3, "tier": "RED", "riskScore": 71, "dosesNeeded": 271, "recentBites14d": 7, "cattleHazards": 2, "daysSinceLastDrive": 18 },
+    { "id": "badambadi", "name": "Badambadi (Link Rd)", "ulb": "CMC", "center": [20.4614, 85.8828], "M": 180, "C": 140, "R": 21, "N": 1159, "coveragePct": 15.5, "tier": "RED", "riskScore": 88, "dosesNeeded": 632, "recentBites14d": 12, "cattleHazards": 5, "daysSinceLastDrive": 30 },
+    { "id": "cda-6", "name": "CDA Sector 6", "ulb": "CMC", "center": [20.4728, 85.8364], "M": 340, "C": 85, "R": 52, "N": 552, "coveragePct": 61.6, "tier": "AMBER", "riskScore": 43, "dosesNeeded": 47, "recentBites14d": 3, "cattleHazards": 1, "daysSinceLastDrive": 12 }
+  ],
+  "topDispatch": [
+    { "rank": 1, "wardId": "ward-23", "wardName": "Ward 23 (BMC #1)", "riskScore": 91, "tier": "RED", "dosesNeeded": 926 },
+    { "rank": 2, "wardId": "badambadi", "wardName": "Badambadi (Link Rd)", "riskScore": 88, "tier": "RED", "dosesNeeded": 632 },
+    { "rank": 3, "wardId": "jagamara", "wardName": "Jagamara (ITER Belt)", "riskScore": 84, "tier": "RED", "dosesNeeded": 454 }
+  ],
+  "hotspots": [
+    { "clusterId": 1, "wardId": "ward-23", "center": [20.2961, 85.8245], "radiusMeters": 450, "pointCount": 5, "severity": "HIGH" },
+    { "clusterId": 2, "wardId": "badambadi", "center": [20.4614, 85.8828], "radiusMeters": 450, "pointCount": 4, "severity": "HIGH" }
+  ],
+  "sightings": [
+    { "id": 1, "wardId": "jagamara", "lat": 20.2569, "lng": 85.7985, "totalObserved": 6, "notchedObserved": 1, "confidence": 0.92, "includedInBaseline": true, "createdAt": "2026-12-04T04:10:00Z" }
+  ],
+  "bites": [
+    { "id": 1, "wardId": "jagamara", "lat": 20.2572, "lng": 85.7991, "suspectedRabies": true, "severity": "HIGH", "createdAt": "2026-12-04T04:15:00Z" }
+  ],
+  "cattleHazards": [
+    { "id": 1, "wardId": "khandagiri", "lat": 20.2587, "lng": 85.7792, "herdCount": 5, "corridor": "NH-16 Khandagiri", "createdAt": "2026-12-04T03:30:00Z" },
+    { "id": 2, "wardId": "badambadi", "lat": 20.4614, "lng": 85.8828, "herdCount": 4, "corridor": "Cuttack Link Road", "createdAt": "2026-12-04T03:45:00Z" }
+  ],
+  "abcLogs": [
+    { "id": 1, "wardId": "jagamara", "captureLat": 20.2569, "captureLng": 85.7985, "releaseLat": 20.2612, "releaseLng": 85.7985, "distanceMeters": 480, "isViolation": true, "vaccineBatch": "ARV-BMC-2026-09", "createdAt": "2026-12-04T04:20:00Z" }
+  ]
+}
