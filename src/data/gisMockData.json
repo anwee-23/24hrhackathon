@@ -1,0 +1,453 @@
+{
+  "censusSummary": {
+    "label": "BMC '25",
+    "totalDogs": 47126,
+    "baselineCoveragePct": 15.7
+  },
+  "wards": [
+    {
+      "id": "ward-23",
+      "name": "Ward 23",
+      "shortName": "Ward 23",
+      "locality": "Nayapalli",
+      "city": "BMC",
+      "coverage": 15.7,
+      "dogs": 1703,
+      "dosesNeeded": 926,
+      "riskScore": 74.8,
+      "risk": "red",
+      "polygon": [
+        [
+          20.303,
+          85.801
+        ],
+        [
+          20.304,
+          85.814
+        ],
+        [
+          20.296,
+          85.817
+        ],
+        [
+          20.289,
+          85.813
+        ],
+        [
+          20.29,
+          85.799
+        ]
+      ]
+    },
+    {
+      "id": "badambadi",
+      "name": "Badambadi",
+      "shortName": "Badambadi",
+      "locality": "Link Road",
+      "city": "CMC",
+      "coverage": 29.5,
+      "dogs": 949,
+      "dosesNeeded": 385,
+      "riskScore": 63.7,
+      "risk": "red",
+      "polygon": [
+        [
+          20.462,
+          85.875
+        ],
+        [
+          20.464,
+          85.889
+        ],
+        [
+          20.454,
+          85.893
+        ],
+        [
+          20.448,
+          85.884
+        ],
+        [
+          20.451,
+          85.873
+        ]
+      ]
+    },
+    {
+      "id": "jagamara",
+      "name": "Jagamara",
+      "shortName": "Jagamara",
+      "locality": "ITER Belt",
+      "city": "BMC",
+      "coverage": 34.2,
+      "dogs": 1120,
+      "dosesNeeded": 401,
+      "riskScore": 60.4,
+      "risk": "red",
+      "polygon": [
+        [
+          20.258,
+          85.796
+        ],
+        [
+          20.259,
+          85.81
+        ],
+        [
+          20.25,
+          85.813
+        ],
+        [
+          20.244,
+          85.804
+        ],
+        [
+          20.247,
+          85.794
+        ]
+      ]
+    },
+    {
+      "id": "khandagiri",
+      "name": "Khandagiri",
+      "shortName": "Khandagiri",
+      "locality": "NH-16",
+      "city": "BMC",
+      "coverage": 48.0,
+      "dogs": 523,
+      "dosesNeeded": 115,
+      "riskScore": 52.3,
+      "risk": "amber",
+      "polygon": [
+        [
+          20.268,
+          85.769
+        ],
+        [
+          20.267,
+          85.783
+        ],
+        [
+          20.257,
+          85.785
+        ],
+        [
+          20.253,
+          85.774
+        ],
+        [
+          20.258,
+          85.766
+        ]
+      ]
+    },
+    {
+      "id": "old-town",
+      "name": "Old Town",
+      "shortName": "Old Town",
+      "locality": "Lingaraj",
+      "city": "BMC",
+      "coverage": 52.4,
+      "dogs": 1090,
+      "dosesNeeded": 192,
+      "riskScore": 47.2,
+      "risk": "amber",
+      "polygon": [
+        [
+          20.246,
+          85.829
+        ],
+        [
+          20.247,
+          85.844
+        ],
+        [
+          20.237,
+          85.846
+        ],
+        [
+          20.232,
+          85.836
+        ],
+        [
+          20.236,
+          85.826
+        ]
+      ]
+    },
+    {
+      "id": "patia",
+      "name": "Patia",
+      "shortName": "Patia",
+      "locality": "KIIT Sq",
+      "city": "BMC",
+      "coverage": 56.0,
+      "dogs": 1350,
+      "dosesNeeded": 189,
+      "riskScore": 41.6,
+      "risk": "amber",
+      "polygon": [
+        [
+          20.362,
+          85.816
+        ],
+        [
+          20.363,
+          85.832
+        ],
+        [
+          20.352,
+          85.835
+        ],
+        [
+          20.347,
+          85.824
+        ],
+        [
+          20.351,
+          85.813
+        ]
+      ]
+    },
+    {
+      "id": "saheed-nagar",
+      "name": "Saheed Nagar",
+      "shortName": "Saheed Ngr",
+      "locality": "BMC-East",
+      "city": "BMC",
+      "coverage": 72.5,
+      "dogs": 680,
+      "dosesNeeded": 0,
+      "riskScore": 18.4,
+      "risk": "green",
+      "polygon": [
+        [
+          20.299,
+          85.839
+        ],
+        [
+          20.298,
+          85.853
+        ],
+        [
+          20.287,
+          85.855
+        ],
+        [
+          20.283,
+          85.844
+        ],
+        [
+          20.288,
+          85.837
+        ]
+      ]
+    },
+    {
+      "id": "cda-sec-6",
+      "name": "CDA Sec-6",
+      "shortName": "CDA Sec-6",
+      "locality": "Cuttack West",
+      "city": "CMC",
+      "coverage": 76.2,
+      "dogs": 590,
+      "dosesNeeded": 0,
+      "riskScore": 16.1,
+      "risk": "green",
+      "polygon": [
+        [
+          20.483,
+          85.826
+        ],
+        [
+          20.484,
+          85.842
+        ],
+        [
+          20.473,
+          85.845
+        ],
+        [
+          20.468,
+          85.834
+        ],
+        [
+          20.472,
+          85.824
+        ]
+      ]
+    }
+  ],
+  "citizenReports": [
+    {
+      "id": 101,
+      "lat": 20.2512,
+      "lng": 85.8025,
+      "count": 6,
+      "notes": "Pack near ITER main gate",
+      "createdAt": "2026-12-03T12:40:00Z"
+    },
+    {
+      "id": 102,
+      "lat": 20.2962,
+      "lng": 85.808,
+      "count": 9,
+      "notes": "Nayapalli market lane",
+      "createdAt": "2026-12-03T12:22:00Z"
+    },
+    {
+      "id": 103,
+      "lat": 20.3545,
+      "lng": 85.8248,
+      "count": 5,
+      "notes": "KIIT road crossing",
+      "createdAt": "2026-12-03T11:50:00Z"
+    },
+    {
+      "id": 104,
+      "lat": 20.261,
+      "lng": 85.7765,
+      "count": 7,
+      "notes": "Khandagiri service road",
+      "createdAt": "2026-12-03T11:20:00Z"
+    },
+    {
+      "id": 105,
+      "lat": 20.4565,
+      "lng": 85.8825,
+      "count": 8,
+      "notes": "Badambadi bus bay",
+      "createdAt": "2026-12-03T10:55:00Z"
+    }
+  ],
+  "abcReports": [
+    {
+      "id": "ABC-901",
+      "code": "ABC-901",
+      "ward": "Ward 23 \u00b7 Nayapalli",
+      "captureLat": 20.294,
+      "captureLng": 85.805,
+      "releaseLat": 20.2998,
+      "releaseLng": 85.8055,
+      "distanceM": 647,
+      "violation": true
+    },
+    {
+      "id": "ABC-902",
+      "code": "ABC-902",
+      "ward": "Badambadi \u00b7 CMC",
+      "captureLat": 20.4545,
+      "captureLng": 85.881,
+      "releaseLat": 20.4582,
+      "releaseLng": 85.8816,
+      "distanceM": 416,
+      "violation": true
+    },
+    {
+      "id": "ABC-903",
+      "code": "ABC-903",
+      "ward": "Jagamara \u00b7 ITER Belt",
+      "captureLat": 20.25,
+      "captureLng": 85.802,
+      "releaseLat": 20.2543,
+      "releaseLng": 85.8024,
+      "distanceM": 480,
+      "violation": true
+    },
+    {
+      "id": "ABC-904",
+      "code": "ABC-904",
+      "ward": "Saheed Nagar \u00b7 BMC",
+      "captureLat": 20.291,
+      "captureLng": 85.8455,
+      "releaseLat": 20.2914,
+      "releaseLng": 85.8457,
+      "distanceM": 49,
+      "violation": false
+    },
+    {
+      "id": "ABC-905",
+      "code": "ABC-905",
+      "ward": "Patia \u00b7 BMC",
+      "captureLat": 20.354,
+      "captureLng": 85.824,
+      "releaseLat": 20.3547,
+      "releaseLng": 85.8244,
+      "distanceM": 88,
+      "violation": false
+    }
+  ],
+  "cattle": [
+    {
+      "id": 301,
+      "lat": 20.2965,
+      "lng": 85.8595,
+      "road": "NH-16 \u00b7 Rasulgarh Flyover"
+    },
+    {
+      "id": 302,
+      "lat": 20.2625,
+      "lng": 85.7825,
+      "road": "NH-16 \u00b7 Khandagiri Square"
+    },
+    {
+      "id": 303,
+      "lat": 20.4495,
+      "lng": 85.888,
+      "road": "Link Road \u00b7 Cuttack"
+    },
+    {
+      "id": 304,
+      "lat": 20.2935,
+      "lng": 85.8475,
+      "road": "Vani Vihar \u00b7 NH-16"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "baseline-puri-rd",
+      "lat": 20.2512,
+      "lng": 85.848,
+      "radiusM": 520,
+      "points": 5,
+      "label": "Outbreak Cluster"
+    }
+  ],
+  "populationTrend": [
+    {
+      "day": "Mon",
+      "dogs": 3820,
+      "vaccinated": 2140
+    },
+    {
+      "day": "Tue",
+      "dogs": 4190,
+      "vaccinated": 2480
+    },
+    {
+      "day": "Wed",
+      "dogs": 4450,
+      "vaccinated": 2720
+    },
+    {
+      "day": "Thu",
+      "dogs": 4890,
+      "vaccinated": 3040
+    },
+    {
+      "day": "Fri",
+      "dogs": 5260,
+      "vaccinated": 3390
+    },
+    {
+      "day": "Sat",
+      "dogs": 5690,
+      "vaccinated": 3710
+    },
+    {
+      "day": "Sun",
+      "dogs": 6010,
+      "vaccinated": 4050
+    }
+  ]
+}

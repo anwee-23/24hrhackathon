@@ -1,0 +1,28 @@
+{
+  "kpis": [
+    {
+      "title": "Total Dogs",
+      "value": "47,126",
+      "subtitle": "BMC Sept 2025 census",
+      "color": "blue"
+    },
+    {
+      "title": "Sterilization Coverage",
+      "value": "58%",
+      "subtitle": "Illustrative demo value",
+      "color": "green"
+    },
+    {
+      "title": "Active Alerts",
+      "value": "12",
+      "subtitle": "Simulated alerts",
+      "color": "orange"
+    },
+    {
+      "title": "Doses Administered",
+      "value": "2,450",
+      "subtitle": "Simulated doses",
+      "color": "purple"
+    }
+  ]
+}
